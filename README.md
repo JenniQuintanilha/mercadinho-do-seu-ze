@@ -120,4 +120,4 @@ Este projeto está sob a licença JJL.
 
 ---
 
-**Desenvolvido com ❤️ para pequenos comerciantes**
+**Desenvolvido com ❤️ para pequenos comerciantes**# mercadinho-do-seu-ze
